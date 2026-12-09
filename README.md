@@ -339,6 +339,7 @@ npm run zip            # dist/ → ZIP
 ## 문서
 
 - 사용 설명서(GitHub Pages): <https://soma0sd.github.io/docexporter-for-notion/>
+- 개발자 사이트(다른 앱·오픈소스 목록): <https://soma0sd.dev/releases/#opensource>
 - 설명서 원본: `docs/index.html` (`main` 브랜치의 `/docs` 폴더를 Pages 소스로 사용)
 - 설명서에 쓰는 이미지는 `docs/images/` 에 두며, `store/` 의 스토어 스크린샷을 복사한 것입니다.
 
